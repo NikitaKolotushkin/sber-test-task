@@ -3,6 +3,7 @@
 # Для сокрытия тестовых .docx и .xlsx файлов
 *.doc*
 *xls*
+*.pdf
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
