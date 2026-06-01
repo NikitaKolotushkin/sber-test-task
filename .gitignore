@@ -1,3 +1,9 @@
+.DS_Store
+
+# Для сокрытия тестовых .docx и .xlsx файлов
+*.doc*
+*xls*
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
