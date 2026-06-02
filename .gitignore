@@ -7,6 +7,7 @@
 
 # Исключение для файлов ответов
 !answer.pdf
+!answer.xls*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
